@@ -11,8 +11,8 @@
 | Metric           |   Value |
 | :--------------- | ------: |
 | Languages        |      55 |
-| Lines (all-time) | 402,658 |
-| Lines (90d)      | 197,107 |
+| Lines (all-time) | 402,662 |
+| Lines (90d)      | 190,401 |
 | Repositories     |      49 |
 
 <sub><strong>Programming:</strong> <code>Agda</code>, <code>AWK</code>, <code>BASH</code>, <code>Batch</code>, <code>Bitbake</code>, <code>C</code>, <code>C#</code>, <code>C++</code>, <code>Cabal</code>, <code>Clojure</code>, <code>CMake</code>, <code>Common Lisp</code>, <code>Coq</code>, <code>Elixir</code>, <code>Emacs Lisp</code>, <code>F#</code>, <code>F*</code>, <code>Forge Config</code>, <code>fstar</code>, <code>Go</code>, <code>Haskell</code>, <code>Idris</code>, <code>Isabelle</code>, <code>Java</code>, <code>JavaScript</code>, <code>jq</code>, <code>Just</code>, <code>Kotlin</code>, <code>Lean</code>, <code>lean4</code>, <code>Lua</code>, <code>Makefile</code>, <code>MSBuild</code>, <code>OCaml/Reason</code>, <code>Perl</code>, <code>Python</code>, <code>QML</code>, <code>Roc</code>, <code>Rust</code>, <code>Scala</code>, <code>Shell</code>, <code>TypeScript</code>, <code>Visual Studio Solution</code></sub><br>
@@ -77,9 +77,9 @@
 <table>
 <tr><td>Private (2)</td><td align="right">12,922</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/44a51c.svg" width="10" height="10"> <code><a href="https://doc.qt.io/qt-6/qmlreference.html">QML</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;12,142</code>&nbsp;<img src="assets/bar/44a51c-4.svg" height="11">&nbsp;<code>&nbsp;4.4%</code></summary>
+<details><summary><img src="assets/dot/44a51c.svg" width="10" height="10"> <code><a href="https://doc.qt.io/qt-6/qmlreference.html">QML</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;12,146</code>&nbsp;<img src="assets/bar/44a51c-4.svg" height="11">&nbsp;<code>&nbsp;4.4%</code></summary>
 <table>
-<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">12,142</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">12,146</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
 <details><summary><img src="assets/dot/c065db.svg" width="10" height="10"> <code><a href="https://www.gnu.org/software/emacs/">Emacs Lisp</a>&nbsp;&nbsp;</code><code>&nbsp;&nbsp;11,955</code>&nbsp;<img src="assets/bar/c065db-4.svg" height="11">&nbsp;<code>&nbsp;4.3%</code></summary>
 <table>
@@ -228,94 +228,94 @@
 
 <img src="assets/stack/recent-programming.svg" alt="Programming">
 
-<details><summary><img src="assets/dot/3572A5.svg" width="10" height="10"> <code><a href="https://www.python.org/">Python</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;47,227</code>&nbsp;<img src="assets/bar/3572A5-31.svg" height="11">&nbsp;<code>34.8%</code></summary>
+<details><summary><img src="assets/dot/3572A5.svg" width="10" height="10"> <code><a href="https://www.python.org/">Python</a>&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;47,200</code>&nbsp;<img src="assets/bar/3572A5-31.svg" height="11">&nbsp;<code>35.8%</code></summary>
 <table>
 <tr><td>Private (2)</td><td align="right">37,725</td><td><img src="assets/bar/8b949e-70.svg" height="11"> 79.9%</td></tr>
-<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">9,502</td><td><img src="assets/bar/8b949e-18.svg" height="11"> 20.1%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">9,475</td><td><img src="assets/bar/8b949e-18.svg" height="11"> 20.1%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/5e5086.svg" width="10" height="10"> <code><a href="https://www.haskell.org">Haskell</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;21,977</code>&nbsp;<img src="assets/bar/5e5086-14.svg" height="11">&nbsp;<code>16.2%</code></summary>
+<details><summary><img src="assets/dot/5e5086.svg" width="10" height="10"> <code><a href="https://www.haskell.org">Haskell</a>&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;21,977</code>&nbsp;<img src="assets/bar/5e5086-15.svg" height="11">&nbsp;<code>16.6%</code></summary>
 <table>
 <tr><td>Private</td><td align="right">21,787</td><td><img src="assets/bar/8b949e-87.svg" height="11"> 99.1%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/polymorphic-type-slicing-mechanisation">MaxCarroll0/polymorphic-type-slicing-mechanisation</a></td><td align="right">190</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 0.9%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/315665.svg" width="10" height="10"> <code><a href="https://wiki.portal.chalmers.se/agda">Agda</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;16,844</code>&nbsp;<img src="assets/bar/315665-11.svg" height="11">&nbsp;<code>12.4%</code></summary>
+<details><summary><img src="assets/dot/315665.svg" width="10" height="10"> <code><a href="https://wiki.portal.chalmers.se/agda">Agda</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;16,844</code>&nbsp;<img src="assets/bar/315665-11.svg" height="11">&nbsp;<code>12.8%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/polymorphic-type-slicing-mechanisation">MaxCarroll0/polymorphic-type-slicing-mechanisation</a></td><td align="right">16,844</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/dea584.svg" width="10" height="10"> <code><a href="https://www.rust-lang.org">Rust</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;15,530</code>&nbsp;<img src="assets/bar/dea584-10.svg" height="11">&nbsp;<code>11.4%</code></summary>
+<details><summary><img src="assets/dot/dea584.svg" width="10" height="10"> <code><a href="https://www.rust-lang.org">Rust</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;15,530</code>&nbsp;<img src="assets/bar/dea584-10.svg" height="11">&nbsp;<code>11.8%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">15,530</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/44a51c.svg" width="10" height="10"> <code><a href="https://doc.qt.io/qt-6/qmlreference.html">QML</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;12,142</code>&nbsp;<img src="assets/bar/44a51c-8.svg" height="11">&nbsp;<code>&nbsp;8.9%</code></summary>
+<details><summary><img src="assets/dot/44a51c.svg" width="10" height="10"> <code><a href="https://doc.qt.io/qt-6/qmlreference.html">QML</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;12,146</code>&nbsp;<img src="assets/bar/44a51c-8.svg" height="11">&nbsp;<code>&nbsp;9.2%</code></summary>
 <table>
-<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">12,142</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">12,146</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/3178c6.svg" width="10" height="10"> <code><a href="https://www.typescriptlang.org">TypeScript</a>&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;5,195</code>&nbsp;<img src="assets/bar/3178c6-3.svg" height="11">&nbsp;<code>&nbsp;3.8%</code></summary>
+<details><summary><img src="assets/dot/3178c6.svg" width="10" height="10"> <code><a href="https://www.typescriptlang.org">TypeScript</a></code><code>&nbsp;&nbsp;&nbsp;5,195</code>&nbsp;<img src="assets/bar/3178c6-3.svg" height="11">&nbsp;<code>&nbsp;3.9%</code></summary>
 <table>
 <tr><td>Private</td><td align="right">5,195</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/c065db.svg" width="10" height="10"> <code><a href="https://www.gnu.org/software/emacs/">Emacs Lisp</a>&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;4,520</code>&nbsp;<img src="assets/bar/c065db-3.svg" height="11">&nbsp;<code>&nbsp;3.3%</code></summary>
+<details><summary><img src="assets/dot/c065db.svg" width="10" height="10"> <code><a href="https://www.gnu.org/software/emacs/">Emacs Lisp</a></code><code>&nbsp;&nbsp;&nbsp;4,520</code>&nbsp;<img src="assets/bar/c065db-3.svg" height="11">&nbsp;<code>&nbsp;3.4%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">4,520</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/89e051.svg" width="10" height="10"> <code><a href="https://www.gnu.org/software/bash/">Shell</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;4,153</code>&nbsp;<img src="assets/bar/89e051-3.svg" height="11">&nbsp;<code>&nbsp;3.1%</code></summary>
+<details><summary><img src="assets/dot/89e051.svg" width="10" height="10"> <code><a href="https://www.gnu.org/software/bash/">Shell</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;4,153</code>&nbsp;<img src="assets/bar/89e051-3.svg" height="11">&nbsp;<code>&nbsp;3.1%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">3,355</td><td><img src="assets/bar/8b949e-71.svg" height="11"> 80.8%</td></tr>
 <tr><td>Private (5)</td><td align="right">658</td><td><img src="assets/bar/8b949e-14.svg" height="11"> 15.8%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/Bidirectional-Type-Slicing-POPL">MaxCarroll0/Bidirectional-Type-Slicing-POPL</a></td><td align="right">126</td><td><img src="assets/bar/8b949e-3.svg" height="11"> 3.0%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">14</td><td><img src="assets/bar/8b949e-0.svg" height="11"> 0.3%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/ef7a08.svg" width="10" height="10"> <code><a href="https://ocaml.org/">OCaml/Reason</a></code><code>&nbsp;&nbsp;&nbsp;3,776</code>&nbsp;<img src="assets/bar/ef7a08-2.svg" height="11">&nbsp;<code>&nbsp;2.8%</code></summary>
-<table>
-<tr><td>Private</td><td align="right">3,776</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
-</table></details>
-<details><summary><img src="assets/dot/000080.svg" width="10" height="10"> <code><a href="https://lua.org/">Lua</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;2,504</code>&nbsp;<img src="assets/bar/000080-2.svg" height="11">&nbsp;<code>&nbsp;1.8%</code></summary>
+<details><summary><img src="assets/dot/000080.svg" width="10" height="10"> <code><a href="https://lua.org/">Lua</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;2,504</code>&nbsp;<img src="assets/bar/000080-2.svg" height="11">&nbsp;<code>&nbsp;1.9%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">1,608</td><td><img src="assets/bar/8b949e-57.svg" height="11"> 64.2%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">814</td><td><img src="assets/bar/8b949e-29.svg" height="11"> 32.5%</td></tr>
 <tr><td>Private</td><td align="right">54</td><td><img src="assets/bar/8b949e-2.svg" height="11"> 2.2%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0">MaxCarroll0/MaxCarroll0</a></td><td align="right">28</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 1.1%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/555555.svg" width="10" height="10"> <code><a href="https://en.cppreference.com/w/c">C</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;1,267</code>&nbsp;<img src="assets/bar/555555-1.svg" height="11">&nbsp;<code>&nbsp;0.9%</code></summary>
+<details><summary><img src="assets/dot/555555.svg" width="10" height="10"> <code><a href="https://en.cppreference.com/w/c">C</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;1,267</code>&nbsp;<img src="assets/bar/555555-1.svg" height="11">&nbsp;<code>&nbsp;1.0%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">1,267</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/f1e05a.svg" width="10" height="10"> <code><a href="https://ecma-international.org/publications-and-standards/standards/ecma-262/">JavaScript</a>&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;333</code>&nbsp;<img src="assets/bar/f1e05a-0.svg" height="11">&nbsp;<code>&nbsp;0.2%</code></summary>
+<details><summary><img src="assets/dot/f1e05a.svg" width="10" height="10"> <code><a href="https://ecma-international.org/publications-and-standards/standards/ecma-262/">JavaScript</a></code><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;333</code>&nbsp;<img src="assets/bar/f1e05a-0.svg" height="11">&nbsp;<code>&nbsp;0.3%</code></summary>
 <table>
 <tr><td>Private</td><td align="right">274</td><td><img src="assets/bar/8b949e-72.svg" height="11"> 82.3%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">50</td><td><img src="assets/bar/8b949e-13.svg" height="11"> 15.0%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">9</td><td><img src="assets/bar/8b949e-2.svg" height="11"> 2.7%</td></tr>
 </table></details>
-<img src="assets/dot/8b949e.svg" width="10" height="10"> <code>Others&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;429</code>&nbsp;<img src="assets/bar/8b949e-0.svg" height="11">&nbsp;<code>&nbsp;0.3%</code><br>
+<details><summary><img src="assets/dot/9a6700.svg" width="10" height="10"> <code>Cabal&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;174</code>&nbsp;<img src="assets/bar/9a6700-0.svg" height="11">&nbsp;<code>&nbsp;0.1%</code></summary>
+<table>
+<tr><td>Private</td><td align="right">174</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
+</table></details>
+<img src="assets/dot/8b949e.svg" width="10" height="10"> <code>Others&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;181</code>&nbsp;<img src="assets/bar/8b949e-0.svg" height="11">&nbsp;<code>&nbsp;0.1%</code><br>
 
 </td>
 <td valign="top">
 
 <img src="assets/stack/recent-prose.svg" alt="Prose">
 
-<details><summary><img src="assets/dot/083fa1.svg" width="10" height="10"> <code><a href="https://commonmark.org">Markdown</a></code><code>&nbsp;&nbsp;22,408</code>&nbsp;<img src="assets/bar/083fa1-52.svg" height="11">&nbsp;<code>58.7%</code></summary>
+<details><summary><img src="assets/dot/083fa1.svg" width="10" height="10"> <code><a href="https://commonmark.org">Markdown</a></code><code>&nbsp;&nbsp;19,719</code>&nbsp;<img src="assets/bar/083fa1-49.svg" height="11">&nbsp;<code>55.6%</code></summary>
 <table>
-<tr><td>Private (7)</td><td align="right">20,232</td><td><img src="assets/bar/8b949e-79.svg" height="11"> 90.3%</td></tr>
-<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">1,357</td><td><img src="assets/bar/8b949e-5.svg" height="11"> 6.1%</td></tr>
-<tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">572</td><td><img src="assets/bar/8b949e-2.svg" height="11"> 2.6%</td></tr>
-<tr><td><a href="https://github.com/MaxCarroll0/polymorphic-type-slicing-mechanisation">MaxCarroll0/polymorphic-type-slicing-mechanisation</a></td><td align="right">182</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 0.8%</td></tr>
+<tr><td>Private (6)</td><td align="right">17,543</td><td><img src="assets/bar/8b949e-78.svg" height="11"> 89.0%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">1,357</td><td><img src="assets/bar/8b949e-6.svg" height="11"> 6.9%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">572</td><td><img src="assets/bar/8b949e-3.svg" height="11"> 2.9%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/polymorphic-type-slicing-mechanisation">MaxCarroll0/polymorphic-type-slicing-mechanisation</a></td><td align="right">182</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 0.9%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/Bidirectional-Type-Slicing-POPL">MaxCarroll0/Bidirectional-Type-Slicing-POPL</a></td><td align="right">65</td><td><img src="assets/bar/8b949e-0.svg" height="11"> 0.3%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/e34c26.svg" width="10" height="10"> <code><a href="https://html.spec.whatwg.org/">HTML</a>&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;6,636</code>&nbsp;<img src="assets/bar/e34c26-15.svg" height="11">&nbsp;<code>17.4%</code></summary>
+<details><summary><img src="assets/dot/e34c26.svg" width="10" height="10"> <code><a href="https://html.spec.whatwg.org/">HTML</a>&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;6,636</code>&nbsp;<img src="assets/bar/e34c26-16.svg" height="11">&nbsp;<code>18.7%</code></summary>
 <table>
 <tr><td>Private (3)</td><td align="right">6,591</td><td><img src="assets/bar/8b949e-87.svg" height="11"> 99.3%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">45</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 0.7%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/77aa99.svg" width="10" height="10"> <code><a href="https://orgmode.org">Org</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;4,145</code>&nbsp;<img src="assets/bar/77aa99-10.svg" height="11">&nbsp;<code>10.9%</code></summary>
+<details><summary><img src="assets/dot/77aa99.svg" width="10" height="10"> <code><a href="https://orgmode.org">Org</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;4,145</code>&nbsp;<img src="assets/bar/77aa99-10.svg" height="11">&nbsp;<code>11.7%</code></summary>
 <table>
 <tr><td>Private (2)</td><td align="right">4,038</td><td><img src="assets/bar/8b949e-86.svg" height="11"> 97.4%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">107</td><td><img src="assets/bar/8b949e-2.svg" height="11"> 2.6%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/3D6117.svg" width="10" height="10"> <code><a href="https://tug.org/">TeX</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;2,660</code>&nbsp;<img src="assets/bar/3D6117-6.svg" height="11">&nbsp;<code>&nbsp;7.0%</code></summary>
+<details><summary><img src="assets/dot/3D6117.svg" width="10" height="10"> <code><a href="https://tug.org/">TeX</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;2,660</code>&nbsp;<img src="assets/bar/3D6117-7.svg" height="11">&nbsp;<code>&nbsp;7.5%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/Bidirectional-Type-Slicing-POPL">MaxCarroll0/Bidirectional-Type-Slicing-POPL</a></td><td align="right">2,660</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/663399.svg" width="10" height="10"> <code><a href="https://www.w3.org/Style/CSS/">CSS</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;2,314</code>&nbsp;<img src="assets/bar/663399-5.svg" height="11">&nbsp;<code>&nbsp;6.1%</code></summary>
+<details><summary><img src="assets/dot/663399.svg" width="10" height="10"> <code><a href="https://www.w3.org/Style/CSS/">CSS</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code>&nbsp;&nbsp;&nbsp;2,314</code>&nbsp;<img src="assets/bar/663399-6.svg" height="11">&nbsp;<code>&nbsp;6.5%</code></summary>
 <table>
 <tr><td><a href="https://github.com/MaxCarroll0/MaxCarroll0.github.io">MaxCarroll0/MaxCarroll0.github.io</a></td><td align="right">1,646</td><td><img src="assets/bar/8b949e-63.svg" height="11"> 71.1%</td></tr>
 <tr><td>Private (2)</td><td align="right">668</td><td><img src="assets/bar/8b949e-25.svg" height="11"> 28.9%</td></tr>
@@ -323,14 +323,14 @@
 
 <img src="assets/stack/recent-configs-data.svg" alt="Configs / Data">
 
-<details><summary><img src="assets/dot/7e7eff.svg" width="10" height="10"> <code><a href="https://nixos.org">Nix</a>&nbsp;</code><code>&nbsp;&nbsp;13,004</code>&nbsp;<img src="assets/bar/7e7eff-50.svg" height="11">&nbsp;<code>56.4%</code></summary>
+<details><summary><img src="assets/dot/7e7eff.svg" width="10" height="10"> <code><a href="https://nixos.org">Nix</a>&nbsp;</code><code>&nbsp;&nbsp;12,860</code>&nbsp;<img src="assets/bar/7e7eff-49.svg" height="11">&nbsp;<code>56.1%</code></summary>
 <table>
-<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">10,304</td><td><img src="assets/bar/8b949e-70.svg" height="11"> 79.2%</td></tr>
-<tr><td>Private (5)</td><td align="right">2,460</td><td><img src="assets/bar/8b949e-17.svg" height="11"> 18.9%</td></tr>
+<tr><td><a href="https://github.com/MaxCarroll0/nixOS-config">MaxCarroll0/nixOS-config</a></td><td align="right">10,303</td><td><img src="assets/bar/8b949e-71.svg" height="11"> 80.1%</td></tr>
+<tr><td>Private (4)</td><td align="right">2,317</td><td><img src="assets/bar/8b949e-16.svg" height="11"> 18.0%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/Bidirectional-Type-Slicing-POPL">MaxCarroll0/Bidirectional-Type-Slicing-POPL</a></td><td align="right">142</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 1.1%</td></tr>
 <tr><td><a href="https://github.com/MaxCarroll0/polymorphic-type-slicing-mechanisation">MaxCarroll0/polymorphic-type-slicing-mechanisation</a></td><td align="right">98</td><td><img src="assets/bar/8b949e-1.svg" height="11"> 0.8%</td></tr>
 </table></details>
-<details><summary><img src="assets/dot/0060ac.svg" width="10" height="10"> <code><a href="https://www.w3.org/xml">XML</a>&nbsp;</code><code>&nbsp;&nbsp;&nbsp;5,332</code>&nbsp;<img src="assets/bar/0060ac-20.svg" height="11">&nbsp;<code>23.1%</code></summary>
+<details><summary><img src="assets/dot/0060ac.svg" width="10" height="10"> <code><a href="https://www.w3.org/xml">XML</a>&nbsp;</code><code>&nbsp;&nbsp;&nbsp;5,332</code>&nbsp;<img src="assets/bar/0060ac-20.svg" height="11">&nbsp;<code>23.3%</code></summary>
 <table>
 <tr><td>Private</td><td align="right">5,332</td><td><img src="assets/bar/8b949e-88.svg" height="11"> 100.0%</td></tr>
 </table></details>
